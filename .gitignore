@@ -1,0 +1,6 @@
+node_modules/
+.env
+scratch/
+src/generated/module_component_*.ts
+.system_generated/
+*.log
